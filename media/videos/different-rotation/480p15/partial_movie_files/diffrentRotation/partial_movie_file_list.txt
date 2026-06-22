@@ -1,0 +1,3 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/lakshya/learning-manim/media/videos/different-rotation/480p15/partial_movie_files/diffrentRotation/1584795214_4201528103_3056042232.mp4'
+file 'file:/home/lakshya/learning-manim/media/videos/different-rotation/480p15/partial_movie_files/diffrentRotation/4072820271_1432596116_517221720.mp4'
